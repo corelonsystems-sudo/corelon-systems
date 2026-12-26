@@ -2594,3 +2594,77 @@ ul { list-style: none; }
         font-size: 0.8rem;
     }
 }
+
+
+/* ====== PRODUCTS SECTION ====== */
+.products-section {
+    padding: 5rem 0;
+    background: linear-gradient(180deg, #0b1220 0%, #0f172a 100%);
+}
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+.product-card {
+    background: rgba(255,255,255,.04);
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 18px;
+    padding: 2rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    transition: transform .25s, border-color .25s, box-shadow .25s;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(96,165,250,.45);
+    box-shadow: 0 24px 48px -24px rgba(0,0,0,.5);
+}
+.product-icon {
+    width: 54px;
+    height: 54px;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 1.4rem;
+    color: #fff;
+    margin-bottom: 1.25rem;
+}
+.product-icon.sacco { background: linear-gradient(135deg, #1B5E96, #154a7a); }
+.product-icon.corebizflow { background: linear-gradient(135deg, #2c3e50, #f97316); }
+.product-icon.farmledger { background: linear-gradient(135deg, #1e6b3a, #14522b); }
+.product-card h3 { color: #f1f5f9; font-size: 1.25rem; font-weight: 700; margin-bottom: .5rem; }
+.product-tag {
+    display: inline-block;
+    font-size: .7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #60a5fa;
+    margin-bottom: .75rem;
+}
+.product-card p { color: #94a3b8; font-size: .92rem; line-height: 1.65; flex: 1; }
+.product-links { display: flex; gap: .75rem; margin-top: 1.5rem; align-items: center; }
+.product-visit {
+    display: inline-flex;
+    align-items: center;
+    gap: .45rem;
+    color: #fff;
+    font-weight: 600;
+    font-size: .88rem;
+    padding: .6rem 1.1rem;
+    border-radius: 9px;
+    background: rgba(96,165,250,.16);
+    border: 1px solid rgba(96,165,250,.35);
+    transition: background .2s;
+    text-decoration: none;
+}
+.product-visit:hover { background: rgba(96,165,250,.28); color: #fff; }
+.product-trial {
+    color: #94a3b8;
+    font-size: .88rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+.product-trial:hover { color: #e2e8f0; }
+@media (max-width: 991px) { .products-grid { grid-template-columns: 1fr; } }
