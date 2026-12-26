@@ -2668,3 +2668,6 @@ ul { list-style: none; }
 }
 .product-trial:hover { color: #e2e8f0; }
 @media (max-width: 991px) { .products-grid { grid-template-columns: 1fr; } }
+
+.products-section .section-heading h2 { color: #f1f5f9; }
+.products-section .section-heading p { color: #94a3b8; }
