@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script>
+    (function () {
+        var p = location.pathname;
+        if (p === '/index.html') { location.replace('/' + location.search + location.hash); return; }
+        var m = p.match(/^\/([a-z-]+)\.html$/);
+        if (m) { location.replace('/' + m[1] + location.search + location.hash); }
+    })();
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Corelon Systems</title>
