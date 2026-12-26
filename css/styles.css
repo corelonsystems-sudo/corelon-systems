@@ -2916,3 +2916,7 @@ ul { list-style: none; }
     background: #e8f0fe !important;
     color: var(--lt-blue) !important;
 }
+
+
+/* ====== GLOBAL 80% ZOOM ====== */
+body { zoom: 0.8; }
