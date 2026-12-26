@@ -36,7 +36,7 @@
         <section class="page-header">
             <div class="container">
                 <h1>Our Portfolio</h1>
-                <p>Real projects. Real results. Explore what we've built.</p>
+                <p>Production systems built by Corelon — each available for a free 3-day trial.</p>
                 <div class="breadcrumb">
                     <a href="index.html">Home</a> <span>/</span> <span>Portfolio</span>
                 </div>
@@ -47,23 +47,19 @@
         <section class="portfolio-section">
             <div class="container">
 
-                <!-- Filter Bar -->
-                <div class="filter-bar reveal">
-                    <button class="filter-btn active" data-filter="all">All</button>
-                    <button class="filter-btn" data-filter="infra">Infrastructure</button>
-                    <button class="filter-btn" data-filter="dev">Development</button>
-                    <button class="filter-btn" data-filter="mobile">Mobile</button>
-                    <button class="filter-btn" data-filter="web">Web</button>
-                    <button class="filter-btn" data-filter="data">Data</button>
-                    <button class="filter-btn" data-filter="network">Networking</button>
-                </div>
+
 
                 <!-- Portfolio Grid -->
                 <div class="portfolio-grid">
 
                     <div class="portfolio-card reveal" data-category="dev">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Corelon SACCO System" loading="lazy">
+                        <div class="card-thumb laptop-wrap">
+                            <div class="laptop">
+                                <div class="laptop-screen">
+                                    <img src="img/sacco-dashboard.png" alt="Corelon SACCO System dashboard" loading="lazy">
+                                </div>
+                                <div class="laptop-base"></div>
+                            </div>
                             <div class="overlay">
                                 <a href="https://sacco.corelonsystems.com/" class="btn btn-white btn-sm">Visit Live Product</a>
                             </div>
@@ -74,12 +70,18 @@
                             <div class="tags">
                                 <span>Django</span><span>Python</span><span>Live Product</span>
                             </div>
+                            <a href="https://sacco.corelonsystems.com/trial-request/" style="display:inline-flex;align-items:center;gap:.4rem;margin-top:.8rem;color:#2563eb;font-weight:600;font-size:.88rem;">Request a free 3-day trial <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
 
                     <div class="portfolio-card reveal" data-category="dev">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="FarmLedger Pro" loading="lazy">
+                        <div class="card-thumb laptop-wrap">
+                            <div class="laptop">
+                                <div class="laptop-screen">
+                                    <img src="img/farmledger-dashboard.png" alt="FarmLedger Pro dashboard" loading="lazy">
+                                </div>
+                                <div class="laptop-base"></div>
+                            </div>
                             <div class="overlay">
                                 <a href="https://farmledger.corelonsystems.com/" class="btn btn-white btn-sm">Visit Live Product</a>
                             </div>
@@ -90,12 +92,18 @@
                             <div class="tags">
                                 <span>Django</span><span>Python</span><span>Live Product</span>
                             </div>
+                            <a href="https://farmledger.corelonsystems.com/trial-request/" style="display:inline-flex;align-items:center;gap:.4rem;margin-top:.8rem;color:#2563eb;font-weight:600;font-size:.88rem;">Request a free 3-day trial <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
 
                     <div class="portfolio-card reveal" data-category="dev">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="CoreBizFlow" loading="lazy">
+                        <div class="card-thumb laptop-wrap">
+                            <div class="laptop">
+                                <div class="laptop-screen">
+                                    <img src="img/corebizflow-dashboard.png" alt="CoreBizFlow dashboard" loading="lazy">
+                                </div>
+                                <div class="laptop-base"></div>
+                            </div>
                             <div class="overlay">
                                 <a href="https://corebizflow.corelonsystems.com/" class="btn btn-white btn-sm">Visit Live Product</a>
                             </div>
@@ -106,102 +114,7 @@
                             <div class="tags">
                                 <span>Django</span><span>Python</span><span>Live Product</span>
                             </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card reveal" data-category="web">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="E-commerce Platform" loading="lazy">
-                            <div class="overlay">
-                                <span class="btn btn-white btn-sm">View Details</span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3>NexaTech E-commerce Platform</h3>
-                            <p>High-performance headless e-commerce platform handling 10k+ daily orders.</p>
-                            <div class="tags">
-                                <span>Next.js</span><span>Shopify</span><span>Vercel</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card reveal" data-category="dev">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="ERP System" loading="lazy">
-                            <div class="overlay">
-                                <span class="btn btn-white btn-sm">View Details</span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3>DataPulse Custom ERP</h3>
-                            <p>End-to-end enterprise resource planning system with real-time inventory tracking.</p>
-                            <div class="tags">
-                                <span>.NET</span><span>Azure</span><span>SQL Server</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card reveal" data-category="network">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Network Overhaul" loading="lazy">
-                            <div class="overlay">
-                                <span class="btn btn-white btn-sm">View Details</span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3>Orbis Gov Network Overhaul</h3>
-                            <p>SD-WAN deployment across 35 government offices with zero-trust security framework.</p>
-                            <div class="tags">
-                                <span>SD-WAN</span><span>Cisco</span><span>Zero Trust</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card reveal" data-category="infra">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Hybrid Cloud" loading="lazy">
-                            <div class="overlay">
-                                <span class="btn btn-white btn-sm">View Details</span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3>LogiTrack Hybrid Cloud</h3>
-                            <p>Designed hybrid cloud architecture connecting on-prem warehouses with AWS workloads.</p>
-                            <div class="tags">
-                                <span>AWS</span><span>VMware</span><span>Kubernetes</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card reveal" data-category="mobile">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1526498460520-4c246339dccb?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fleet App" loading="lazy">
-                            <div class="overlay">
-                                <span class="btn btn-white btn-sm">View Details</span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3>SwiftFleet Driver App</h3>
-                            <p>Real-time fleet tracking app for 2,000+ drivers with offline-first architecture.</p>
-                            <div class="tags">
-                                <span>Flutter</span><span>Firebase</span><span>Maps API</span>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="portfolio-card reveal" data-category="data">
-                        <div class="card-thumb">
-                            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="BI Dashboard" loading="lazy">
-                            <div class="overlay">
-                                <span class="btn btn-white btn-sm">View Details</span>
-                            </div>
-                        </div>
-                        <div class="card-body">
-                            <h3>RetailMax BI Dashboard</h3>
-                            <p>Real-time sales analytics dashboard processing 500k+ transactions daily.</p>
-                            <div class="tags">
-                                <span>Snowflake</span><span>dbt</span><span>Tableau</span>
-                            </div>
+                            <a href="https://corebizflow.corelonsystems.com/trial-request/" style="display:inline-flex;align-items:center;gap:.4rem;margin-top:.8rem;color:#2563eb;font-weight:600;font-size:.88rem;">Request a free 3-day trial <i class="fas fa-arrow-right"></i></a>
                         </div>
                     </div>
 
