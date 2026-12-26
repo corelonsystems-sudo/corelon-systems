@@ -2731,3 +2731,188 @@ ul { list-style: none; }
 .portfolio-card .card-thumb.laptop-wrap .overlay {
     border-radius: 0;
 }
+
+
+/* ====== LIGHT THEME RESTRUCTURE (below hero) ====== */
+:root {
+    --lt-blue: #2563eb;
+    --lt-blue-dark: #1d4ed8;
+    --lt-ink: #0f2547;
+    --lt-muted: #55677f;
+    --lt-line: #e2eaf5;
+    --lt-soft: #f3f8ff;
+    --lt-softer: #f8fbff;
+}
+
+/* ---- AI platform ---- */
+.ai-platform-section {
+    background: linear-gradient(180deg, #ffffff 0%, var(--lt-soft) 100%) !important;
+    color: var(--lt-ink) !important;
+}
+.ai-platform-section h2, .ai-platform-section h3 { color: var(--lt-ink) !important; }
+.ai-platform-section p, .ai-platform-section li { color: var(--lt-muted) !important; }
+.ai-features-list .feature-icon {
+    background: #e3eeff !important;
+    color: var(--lt-blue) !important;
+}
+.ai-features-list strong { color: var(--lt-ink) !important; display: block; }
+.ai-gradient {
+    background: linear-gradient(90deg, var(--lt-blue), #60a5fa) !important;
+    -webkit-background-clip: text !important;
+    background-clip: text !important;
+    -webkit-text-fill-color: transparent !important;
+}
+.ai-card {
+    background: #fff !important;
+    border: 1px solid var(--lt-line) !important;
+    box-shadow: 0 24px 55px -28px rgba(37,99,235,.28) !important;
+}
+.ai-card-title { color: var(--lt-ink) !important; }
+.ai-metric .num { color: var(--lt-blue) !important; }
+.ai-metric .lbl { color: var(--lt-muted) !important; }
+
+/* ---- tech stack ---- */
+.tech-stack-section { background: #fff !important; }
+.tech-stack-section p { color: var(--lt-muted) !important; }
+.tech-icon {
+    background: var(--lt-softer) !important;
+    border: 1px solid var(--lt-line) !important;
+    color: var(--lt-ink) !important;
+}
+.tech-icon i { color: var(--lt-blue) !important; }
+.tech-icon span { color: var(--lt-muted) !important; }
+
+/* ---- products ---- */
+.products-section {
+    background: linear-gradient(180deg, var(--lt-soft) 0%, #ffffff 100%) !important;
+}
+.products-section .section-heading h2 { color: var(--lt-ink) !important; }
+.products-section .section-heading p { color: var(--lt-muted) !important; }
+.product-card {
+    background: #fff !important;
+    border: 1px solid var(--lt-line) !important;
+    box-shadow: 0 14px 34px -22px rgba(15,37,71,.18) !important;
+}
+.product-card:hover {
+    border-color: rgba(37,99,235,.4) !important;
+    box-shadow: 0 26px 50px -24px rgba(37,99,235,.3) !important;
+}
+.product-card h3 { color: var(--lt-ink) !important; }
+.product-tag { color: var(--lt-blue) !important; }
+.product-card p { color: var(--lt-muted) !important; }
+.product-visit {
+    background: #e8f0fe !important;
+    border: 1px solid #c7dbfb !important;
+    color: var(--lt-blue-dark) !important;
+}
+.product-visit:hover { background: #d8e7fd !important; color: var(--lt-blue-dark) !important; }
+.product-trial { color: var(--lt-muted) !important; }
+.product-trial:hover { color: var(--lt-ink) !important; }
+
+/* ---- bento services ---- */
+.bento-section { background: #fff !important; }
+.bento-section .section-heading h2 { color: var(--lt-ink) !important; }
+.bento-section .section-heading p { color: var(--lt-muted) !important; }
+.bento-card {
+    background: var(--lt-softer) !important;
+    border: 1px solid var(--lt-line) !important;
+    box-shadow: 0 10px 26px -20px rgba(15,37,71,.16) !important;
+}
+.bento-card:hover {
+    border-color: rgba(37,99,235,.4) !important;
+    box-shadow: 0 22px 44px -22px rgba(37,99,235,.26) !important;
+}
+.bento-card h3 { color: var(--lt-ink) !important; }
+.bento-card p { color: var(--lt-muted) !important; }
+.bento-card .icon-box {
+    background: #e3eeff !important;
+    color: var(--lt-blue) !important;
+}
+.bento-card li { color: var(--lt-muted) !important; }
+.bento-card .card-link { color: var(--lt-blue) !important; }
+.bento-card.featured {
+    background: linear-gradient(150deg, #2563eb 0%, #1e40af 100%) !important;
+    border: 0 !important;
+}
+.bento-card.featured h3, .bento-card.featured p { color: #fff !important; }
+.bento-card.featured li { color: rgba(255,255,255,.85) !important; }
+.bento-card.featured .icon-box { background: rgba(255,255,255,.16) !important; color: #fff !important; }
+.bento-card.featured .card-link { color: #fff !important; }
+
+/* ---- stats ---- */
+.stats-dark { background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%) !important; }
+.stats-bar { background: transparent !important; border: 0 !important; }
+.stat-number { color: #fff !important; }
+.stat-label { color: rgba(255,255,255,.8) !important; }
+
+/* ---- featured project ---- */
+.featured-project { background: var(--lt-soft) !important; }
+.featured-project .section-heading h2 { color: var(--lt-ink) !important; }
+.project-showcase {
+    background: #fff !important;
+    border: 1px solid var(--lt-line) !important;
+    box-shadow: 0 24px 50px -28px rgba(15,37,71,.2) !important;
+}
+.project-details h3 { color: var(--lt-ink) !important; }
+.project-details p { color: var(--lt-muted) !important; }
+.project-metrics .num { color: var(--lt-blue) !important; }
+.project-metrics .lbl { color: var(--lt-muted) !important; }
+.project-tech-tags span {
+    background: #e8f0fe !important;
+    color: var(--lt-blue-dark) !important;
+    border: 1px solid #c7dbfb !important;
+}
+.btn-outline-light {
+    border: 1px solid var(--lt-blue) !important;
+    color: var(--lt-blue) !important;
+    background: transparent !important;
+}
+.btn-outline-light:hover { background: var(--lt-blue) !important; color: #fff !important; }
+
+/* ---- about preview ---- */
+.about-section { background: #fff !important; }
+.about-section h2 { color: var(--lt-ink) !important; }
+.about-section p { color: var(--lt-muted) !important; }
+.about-section .check-list li { color: var(--lt-muted) !important; }
+.about-section .check-list i { color: var(--lt-blue) !important; }
+
+/* ---- process ---- */
+.process-dark { background: var(--lt-soft) !important; }
+.process-dark .section-heading h2 { color: var(--lt-ink) !important; }
+.process-dark .section-heading p { color: var(--lt-muted) !important; }
+.process-card, .process-step {
+    background: #fff !important;
+    border: 1px solid var(--lt-line) !important;
+}
+.process-card h3, .process-step h3, .process-dark h3 { color: var(--lt-ink) !important; }
+.process-card p, .process-step p, .process-dark p { color: var(--lt-muted) !important; }
+.process-num, .step-number {
+    background: #e3eeff !important;
+    color: var(--lt-blue) !important;
+}
+
+/* ---- testimonials ---- */
+.testimonials-section { background: #fff !important; }
+.testimonials-section .section-heading h2 { color: var(--lt-ink) !important; }
+.testimonials-section .section-heading p { color: var(--lt-muted) !important; }
+.testimonial-card {
+    background: var(--lt-softer) !important;
+    border: 1px solid var(--lt-line) !important;
+}
+.testimonial-card p, .testimonial-text { color: var(--lt-muted) !important; }
+.testimonial-card h4, .testimonial-author strong { color: var(--lt-ink) !important; }
+.testimonial-card .role, .testimonial-author span { color: var(--lt-blue) !important; }
+.stars, .testimonial-card .fa-star { color: #f59e0b !important; }
+
+/* ---- cta banner ---- */
+.cta-banner {
+    background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%) !important;
+}
+.cta-banner h2 { color: #fff !important; }
+.cta-banner p { color: rgba(255,255,255,.85) !important; }
+
+/* ---- generic section-heading on light ---- */
+.section-heading .badge {
+    background: #e8f0fe !important;
+    color: var(--lt-blue) !important;
+}
