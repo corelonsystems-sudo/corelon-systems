@@ -2633,6 +2633,7 @@ ul { list-style: none; }
 .product-icon.sacco { background: linear-gradient(135deg, #1B5E96, #154a7a); }
 .product-icon.corebizflow { background: linear-gradient(135deg, #2c3e50, #f97316); }
 .product-icon.farmledger { background: linear-gradient(135deg, #1e6b3a, #14522b); }
+.product-icon.ums { background: linear-gradient(135deg, #28418c, #1b2f66); }
 .product-card h3 { color: #f1f5f9; font-size: 1.25rem; font-weight: 700; margin-bottom: .5rem; }
 .product-tag {
     display: inline-block;
